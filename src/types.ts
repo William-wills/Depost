@@ -91,7 +91,7 @@ export interface DevPulseReport {
  * Bridge definitions. The keys match `resolver.define(...)` names in
  * `src/index.ts`, so UI calls are checked against backend return types.
  */
-export interface ResolverDefinitions {
+export type ResolverDefinitions = Record<string, (payload: any) => unknown> & {
   getDevPulseReport: (payload: {
     issueKey?: string;
     diff?: string;
@@ -100,4 +100,4 @@ export interface ResolverDefinitions {
     issueKey: string;
     report: DevPulseReport;
   }) => { posted: boolean };
-}
+};
