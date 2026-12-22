@@ -1,6 +1,5 @@
 app:
   id: ari:cloud:ecosystem::app/2d96fdc1-4fbb-4769-af1c-fb2ba4ef5c17
-  name: DevPulse Agent
   runtime:
     name: nodejs24.x
 
@@ -94,3 +93,4 @@ permissions:
     - read:repository:bitbucket
     - read:pullrequest:bitbucket
     - read:confluence-content.summary
+    
