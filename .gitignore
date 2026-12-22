@@ -1,4 +1,4 @@
-node_modules/
+﻿node_modules/
 dist/
 build/
 .forge/
@@ -6,3 +6,15 @@ build/
 .env.*
 *.log
 .DS_Store
+
+# Secrets / tokens
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*token*
+*secret*
+*credentials*.json
+.npmrc
