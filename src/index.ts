@@ -4,7 +4,7 @@
  * - `runRovoAction` is the Rovo action handler (`index.runRovoAction`).
  * - `resolverHandler` serves the UI Kit issue panel via `@forge/bridge/invoke`.
  */
-import { api, route } from '@forge/api';
+import api, { route } from '@forge/api';
 import Resolver from '@forge/resolver';
 import { analyzeDiff, MOCK_DIFF } from './actions/diffAnalyzer';
 import { fetchIssueContext } from './actions/contextFetcher';
