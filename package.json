@@ -6,7 +6,6 @@
   "scripts": {
     "build": "forge build",
     "deploy": "forge deploy",
-    "install": "forge install",
     "tunnel": "forge tunnel",
     "typecheck": "tsc --noEmit"
   },
