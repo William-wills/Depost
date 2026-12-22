@@ -1,0 +1,37 @@
+name: Deploy Forge App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Forge CLI
+        run: npm install -g @forge/cli
+
+      - name: Configure Forge credentials
+        env:
+          FORGE_EMAIL: ${{ secrets.FORGE_EMAIL }}
+          FORGE_API_TOKEN: ${{ secrets.FORGE_API_TOKEN }}
+        run: |
+          forge settings set usage-analytics false
+          printf "%s" "$FORGE_API_TOKEN" | forge login --non-interactive -u "$FORGE_EMAIL" --read-token
+
+      - name: Deploy to Forge (development)
+        run: forge deploy --non-interactive -e development
+
+      - name: Install app on Jira site
+        run: forge install --non-interactive --site Eyong-Dev-Space.atlassian.net --product jira -e development
