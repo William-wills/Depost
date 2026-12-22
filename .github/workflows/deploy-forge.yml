@@ -27,4 +27,5 @@ jobs:
         run: |
           ./node_modules/.bin/forge settings set usage-analytics false
           ./node_modules/.bin/forge deploy --non-interactive -e development
+          ./node_modules/.bin/forge install --non-interactive -e development --site Eyong-Dev-Space.atlassian.net --product jira
           
