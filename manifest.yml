@@ -1,6 +1,5 @@
 app:
-  # Placeholder app ID. Replace with the ARI printed by `forge register`/`forge create`.
-  id: "ari:cloud:ecosystem::app/00000000-0000-4000-8000-000000000000"
+  id: ari:cloud:ecosystem::app/2d96fdc1-4fbb-4769-af1c-fb2ba4ef5c17
   name: DevPulse Agent
   runtime:
     name: nodejs24.x
@@ -24,7 +23,8 @@ modules:
   rovo:agent:
     - key: devpulse-rovo-agent
       name: DevPulse Sentinel
-      description: Scans pull requests, checks security patterns, and links Jira contextual data.
+      description: Scans pull requests, checks security patterns, and links Jira
+        contextual data.
       prompt: |
         You are DevPulse Sentinel, a security-focused teammate for software teams.
         Scan pull request diffs for hardcoded secrets and missing tests, then connect
@@ -46,8 +46,9 @@ modules:
       function: rovo-action-resolver
       actionVerb: GET
       description: >
-        Analyze a pull request diff for hardcoded secrets, missing tests and debug
-        statements, and return a risk report enriched with Jira issue context.
+        Analyze a pull request diff for hardcoded secrets, missing tests and
+        debug statements, and return a risk report enriched with Jira issue
+        context.
       inputs:
         issueKey:
           title: Jira issue key
