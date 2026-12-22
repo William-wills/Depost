@@ -5,7 +5,7 @@
  * All calls degrade gracefully to mock data so the UI and Rovo action keep
  * working in development environments where Jira data is not available.
  */
-import { api, route } from '@forge/api';
+import api, { route } from '@forge/api';
 import type { JiraContext, JiraIssueSummary } from '../types';
 
 interface JiraIssueResponse {
