@@ -87,10 +87,5 @@ permissions:
   scopes:
     - read:jira-work
     - write:jira-work
-    # Correct Forge equivalents of the requested scopes:
-    # - read:code:bitbucket      -> read:repository:bitbucket (+ pull request read)
-    # - read:confluence-content:summary -> read:confluence-content.summary
-    - read:repository:bitbucket
-    - read:pullrequest:bitbucket
     - read:confluence-content.summary
     
