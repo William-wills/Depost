@@ -26,6 +26,5 @@ jobs:
           FORGE_API_TOKEN: ${{ secrets.FORGE_API_TOKEN }}
         run: |
           ./node_modules/.bin/forge settings set usage-analytics false
-          ./node_modules/.bin/forge login --email "$FORGE_EMAIL" --token "$FORGE_API_TOKEN" --non-interactive
           ./node_modules/.bin/forge deploy --non-interactive -e development
           
